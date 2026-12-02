@@ -2,6 +2,10 @@
 
 All notable changes to the Vis iOS SDK. This project follows [Semantic Versioning](https://semver.org).
 
+## [1.0.6] — 2026-12-02
+
+- Improved document confirmation layout. No API changes.
+
 ## [1.0.5] — 2026-12-02
 
 - New verification flow: the document is scanned first and each photo is confirmed; the date of birth opens in a pop-up; updated liveness screen. No API changes.
