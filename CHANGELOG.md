@@ -2,6 +2,10 @@
 
 All notable changes to the Vis iOS SDK. This project follows [Semantic Versioning](https://semver.org).
 
+## [1.0.7] — 2026-12-03
+
+- Improved reliability of device checks. No API changes.
+
 ## [1.0.6] — 2026-12-02
 
 - Improved document confirmation layout. No API changes.

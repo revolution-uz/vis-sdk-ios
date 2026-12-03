@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'VisSDK'
-  s.version          = '1.0.6'
+  s.version          = '1.0.7'
   s.summary          = 'Vis identity-verification SDK for iOS.'
   s.description      = <<-DESC
     Native iOS SDK for the Vis identity-verification platform: document capture
@@ -13,7 +13,7 @@ Pod::Spec.new do |s|
   s.author           = 'vis.uz'
   s.source           = {
     :http   => "https://github.com/revolution-uz/vis-sdk-ios/releases/download/#{s.version}/VisSDK.xcframework.zip",
-    :sha256 => '3915d72f334a0684ae950f2c485da26b44eb454bdefdb06ee9f9807881dfdc40'
+    :sha256 => '9927ddd8d1aa668c4b0aca437e119aa8b85910e8355184ad0e37789afc9e84d3'
   }
 
   s.platform         = :ios, '15.0'

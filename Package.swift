@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VisSDK",
-            url: "https://github.com/revolution-uz/vis-sdk-ios/releases/download/1.0.6/VisSDK.xcframework.zip",
-            checksum: "3915d72f334a0684ae950f2c485da26b44eb454bdefdb06ee9f9807881dfdc40"
+            url: "https://github.com/revolution-uz/vis-sdk-ios/releases/download/1.0.7/VisSDK.xcframework.zip",
+            checksum: "9927ddd8d1aa668c4b0aca437e119aa8b85910e8355184ad0e37789afc9e84d3"
         )
     ]
 )
